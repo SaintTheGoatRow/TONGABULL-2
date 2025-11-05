@@ -1,0 +1,98 @@
+*{
+  margin: 0;
+}
+
+    body{
+        background-image: url(about\ tb.jpg);
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        background-size: cover;
+     }
+ .P1{
+        color: white;
+        margin-top: 100px;
+        margin-bottom: 0px;
+        font-family: arial;
+        font-weight: bold;
+        font-style: italic;
+        font-size: 12px;
+        transition: font-size 1s, color 2s;
+        opacity: 1;
+        
+    }
+    .P1:hover{
+        color: rgb(31, 148, 2);
+        font-size: 14px;
+        transition: font-size 1s, color 2s;
+        cursor: pointer;
+    }
+    .P2{
+        color: white;
+        margin-top: 10px;
+        margin-bottom: 0px;
+        font-family: arial;
+        font-weight: bold;
+        font-style: italic;
+        font-size: 12px;
+        transition: font-size 1s, color 2s, margin-top 1s;
+    }
+    .P2:hover{
+        color: rgb(129, 0, 0);
+        font-size: 14px;
+        transition: font-size 1s, color 2s, margin-top 1s;
+        cursor: pointer;
+    }
+    .P3{
+        color: rgb(255, 255, 255);
+        margin-top: 10px;
+        margin-bottom: 0px;
+        font-family: arial;
+        font-weight: bold;
+        font-style: italic;
+        font-size: 12px;
+        transition: font-size 1s, color 2s, margin-top 1s;
+    }
+    .P3:hover{
+        color: rgb(247, 169, 3);
+        font-size: 14px;
+        transition: font-size 1s, color 2s, margin-top 1s;
+        cursor: pointer;
+    
+    }
+    .P4{
+        color: rgb(255, 255, 255);
+        margin-top: 10px;
+        margin-bottom: 0px;
+        font-family: arial;
+        font-weight: bold;
+        font-style: italic;
+        font-size: 12px;
+        transition: font-size 1s, color 2s, margin-top 1s;
+    }
+    .P4:hover{
+        color: rgb(0, 103, 129);
+        font-size: 14px;
+        transition: font-size 1s, color 2s, margin-top 1s;
+        cursor: pointer;
+    }
+    .edit{
+        color: rgb(0, 0, 0);
+        font-weight: bold;
+    }
+    .span2{
+        color: red;
+        font-weight: bold;
+        
+    }
+    .info{
+      height: 100vh;
+      width: 1000px;
+      margin-top: 0px;
+      margin-left: 150px;
+      opacity: 0.2;
+      transition: 0.5s;
+  
+    }   
+    .info:hover{
+      opacity: 0.8;
+    }
